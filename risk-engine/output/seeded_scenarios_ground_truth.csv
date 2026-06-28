@@ -1,0 +1,6 @@
+scenario_id,zone_id,description,start_offset_days,duration_hours,permit_type,gas_peak_pct,maintenance_lead_hours
+SC-01,Z1,Coke oven gas creep during confined space entry + recent valve maintenance,24,6,confined_space_entry,78.0,3.0
+SC-02,Z2,Blast furnace area hot work permit during elevated temp + gas trend,16,4,hot_work,72.0,2.0
+SC-03,Z1,Repeat coke oven pattern: hot work near sub-alarm gas + maintenance overlap,9,5,hot_work,81.0,1.5
+SC-04,Z2,"Confined space entry during simultaneous temp + gas creep, no maintenance flag",4,3,confined_space_entry,75.0,
+SC-05,Z1,"Near-miss replay: hot work + sub-alarm gas + maintenance, very close to end of window",1,6,hot_work,83.5,2.5

@@ -1,0 +1,6 @@
+scenario_id,zone_id,description,detected_by_compound_engine,detected_by_single_sensor_baseline,first_detection_at,lead_time_minutes_vs_window_end
+SC-01,Z1,Coke oven gas creep during confined space entry + recent valve maintenance,True,False,2026-06-02 10:15:00,225.0
+SC-02,Z2,Blast furnace area hot work permit during elevated temp + gas trend,True,False,2026-06-10 09:40:00,140.0
+SC-03,Z1,Repeat coke oven pattern: hot work near sub-alarm gas + maintenance overlap,True,False,2026-06-17 09:55:00,185.0
+SC-04,Z2,"Confined space entry during simultaneous temp + gas creep, no maintenance flag",True,False,2026-06-22 09:15:00,105.0
+SC-05,Z1,"Near-miss replay: hot work + sub-alarm gas + maintenance, very close to end of window",True,False,2026-06-25 10:10:00,230.0

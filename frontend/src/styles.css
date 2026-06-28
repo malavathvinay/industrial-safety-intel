@@ -1,0 +1,90 @@
+/* =====================================================================
+   Industrial Safety Intelligence - Design System
+   Control-room aesthetic: dark instrument panel, monospace data readouts,
+   SCADA-style status coloring. Built for the subject matter, not a
+   generic SaaS dashboard.
+   ===================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* --- Palette: desaturated industrial dark, status colors carry real meaning --- */
+  --bg-base: #0E1210;
+  --bg-panel: #161D1A;
+  --bg-panel-raised: #1C2521;
+  --bg-tile: #1A211D;
+  --border-hairline: #2A332E;
+  --border-hairline-bright: #3A4640;
+
+  --text-primary: #E8ECE9;
+  --text-secondary: #8FA098;
+  --text-tertiary: #5C6B62;
+
+  --status-safe: #4F9B8B;
+  --status-safe-glow: rgba(79, 155, 139, 0.25);
+  --status-elevated: #E8A33D;
+  --status-elevated-glow: rgba(232, 163, 61, 0.3);
+  --status-critical: #D9453D;
+  --status-critical-glow: rgba(217, 69, 61, 0.35);
+  --status-neutral: #5C6B62;
+
+  --accent-data: #7DD3C0;
+
+  --font-display: 'Inter', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', monospace;
+
+  --radius-sm: 3px;
+  --radius-md: 6px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: var(--font-display);
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--status-safe-glow);
+}
+
+/* Visible keyboard focus - accessibility floor */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent-data);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-hairline-bright) transparent;
+}
